@@ -349,7 +349,7 @@ const props = defineProps({
         aria-describedby="yearHelp"
       />
     </foreignObject>
-    <foreignObject transform="translate(24 246.64)" width="200" height="50" v-if="showContent && editMode">
+    <foreignObject transform="translate(24 246.64)" width="200" height="16" v-if="showContent && editMode">
       <div id="yearHelp" class="form-text"><i class="bi bi-info-circle"></i> Enter a year between 2027 - 2199</div>
     </foreignObject>
     <foreignObject transform="translate(9 345)" width="270" height="110" v-if="showContent">
